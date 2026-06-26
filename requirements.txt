@@ -1,0 +1,24 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+flask>=3.0
+streamlit>=1.35
+
+# Optional advanced models
+xgboost>=2.0
+lightgbm>=4.0
+
+# Optional explainability
+shap>=0.45
+
+# Optional quantum
+qiskit>=1.1
+qiskit-machine-learning>=0.8
+
+# Optional deep anomaly model
+tensorflow>=2.16
